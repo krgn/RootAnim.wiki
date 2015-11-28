@@ -1,4 +1,3 @@
-# Ideas for improvement
 
 * create a nicer animation 
 * listen to `dbus` messages
